@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tv_launcher_bg"
+    android:clipToPadding="false"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:id="@+id/topStatusBar"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:contentDescription="@string/desc_usb"
+            android:src="@drawable/ic_status_usb" />
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginStart="14dp"
+            android:contentDescription="@string/desc_wifi"
+            android:src="@drawable/ic_status_wifi" />
+
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            tools:text="8:08 AM" />
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            tools:text="Saturday,November 11" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:id="@+id/appScroll"
+        android:layout_width="0dp"
+        android:layout_height="226dp"
+        android:layout_marginTop="14dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:paddingStart="42dp"
+        android:paddingEnd="42dp"
+        android:scrollbars="none"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topStatusBar">
+
+        <LinearLayout
+            android:id="@+id/appRow"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/appNetflix"
+                style="@style/TvLauncherBigAppItem">
+
+                <FrameLayout
+                    style="@style/TvLauncherBigAppCard"
+                    android:background="@drawable/bg_app_card_netflix">
+
+                    <ImageView
+                        android:layout_width="76dp"
+                        android:layout_height="100dp"
+                        android:layout_gravity="center"
+                        android:layout_marginBottom="24dp"
+                        android:contentDescription="@string/app_netflix"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/netflix_n_bg" />
+
+                    <TextView
+                        style="@style/TvLauncherBigAppLabel"
+                        android:text="@string/app_netflix_caps" />
+                </FrameLayout>
+
+                <FrameLayout
+                    style="@style/TvLauncherBigAppReflection"
+                    android:background="@drawable/bg_app_card_netflix">
+
+                    <ImageView
+                        android:layout_width="76dp"
+                        android:layout_height="100dp"
+                        android:layout_gravity="center"
+                        android:layout_marginBottom="24dp"
+                        android:contentDescription="@null"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/netflix_n_bg" />
+
+                    <TextView
+                        style="@style/TvLauncherBigAppLabel"
+                        android:text="@string/app_netflix_caps" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/appYoutube"
+                style="@style/TvLauncherBigAppItem"
+                android:layout_marginStart="8dp">
+
+                <FrameLayout
+                    style="@style/TvLauncherBigAppCard"
+                    android:background="@drawable/bg_app_card_youtube">
+
+                    <ImageView
+                        android:layout_width="82dp"
+                        android:layout_height="58dp"
+                        android:layout_gravity="center"
+                        android:layout_marginBottom="26dp"
+                        android:contentDescription="@string/app_youtube"
+                        android:src="@drawable/ic_logo_youtube" />
+
+                    <TextView
+                        style="@style/TvLauncherBigAppLabel"
+                        android:text="@string/app_youtube" />
+                </FrameLayout>
+
+                <FrameLayout
+                    style="@style/TvLauncherBigAppReflection"
+                    android:background="@drawable/bg_app_card_youtube">
+
+                    <ImageView
+                        android:layout_width="82dp"
+                        android:layout_height="58dp"
+                        android:layout_gravity="center"
+                        android:layout_marginBottom="26dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_logo_youtube" />
+
+                    <TextView
+                        style="@style/TvLauncherBigAppLabel"
+                        android:text="@string/app_youtube" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/appGooglePlay"
+                style="@style/TvLauncherBigAppItem"
+                android:layout_marginStart="8dp">
+
+                <FrameLayout
+                    style="@style/TvLauncherBigAppCard"
+                    android:background="@drawable/bg_app_card_google_play">
+
+                    <ImageView
+                        android:layout_width="76dp"
+                        android:layout_height="76dp"
+                        android:layout_gravity="center"
+                        android:layout_marginBottom="22dp"
+                        android:contentDescription="@string/app_google_play"
+                        android:src="@drawable/ic_logo_google_play" />
+
+                    <TextView
+                        style="@style/TvLauncherBigAppLabel"
+                        android:text="@string/app_google_play" />
+                </FrameLayout>
+
+                <FrameLayout
+                    style="@style/TvLauncherBigAppReflection"
+                    android:background="@drawable/bg_app_card_google_play">
+
+                    <ImageView
+                        android:layout_width="76dp"
+                        android:layout_height="76dp"
+                        android:layout_gravity="center"
+                        android:layout_marginBottom="22dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_logo_google_play" />
+
+                    <TextView
+                        style="@style/TvLauncherBigAppLabel"
+                        android:text="@string/app_google_play" />
+                </FrameLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/appChrome"
+                style="@style/TvLauncherBigAppItem"
+                android:layout_marginStart="8dp">
+
+                <FrameLayout
+                    style="@style/TvLauncherBigAppCard"
+                    android:background="@drawable/bg_app_card_chrome">
+
+                    <ImageView
+                        android:layout_width="76dp"
+                        android:layout_height="76dp"
+                        android:layout_gravity="center"
+                        android:layout_marginBottom="20dp"
+                        android:contentDescription="@string/app_chrome"
+                        android:src="@drawable/ic_logo_chrome" />
+
+                    <TextView
+                        style="@style/TvLauncherBigAppLabel"
+                        android:text="@string/app_chrome_lower" />
+                </FrameLayout>
+
+                <FrameLayout
+                    style="@style/TvLauncherBigAppReflection"
+                    android:background="@drawable/bg_app_card_chrome">
+
+                    <ImageView
+                        android:layout_width="76dp"
+                        android:layout_height="76dp"
+                        android:layout_gravity="center"
+                        android:layout_marginBottom="20dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_logo_chrome" />
+
+                    <TextView
+                        style="@style/TvLauncherBigAppLabel"
+                        android:text="@string/app_chrome_lower" />
+                </FrameLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <HorizontalScrollView
+        android:id="@+id/actionScroll"
+        android:layout_width="0dp"
+        android:layout_height="86dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:paddingStart="48dp"
+        android:paddingEnd="48dp"
+        android:scrollbars="none"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/appScroll">
+
+        <LinearLayout
+            android:id="@+id/actionRow"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <FrameLayout
+                android:id="@+id/btnKeystone"
+                style="@style/TvLauncherBottomButton">
+
+                <ImageView
+                    style="@style/TvLauncherBottomIcon"
+                    android:contentDescription="@string/action_keystone"
+                    android:src="@drawable/tv_icon_keystone" />
+
+                <TextView
+                    style="@style/TvLauncherBottomLabel"
+                    android:text="@string/action_keystone" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnMiracast"
+                style="@style/TvLauncherBottomButton"
+                android:layout_marginStart="8dp">
+
+                <ImageView
+                    style="@style/TvLauncherBottomIcon"
+                    android:contentDescription="@string/action_miracast"
+                    android:src="@drawable/tv_icon_miracast" />
+
+                <TextView
+                    style="@style/TvLauncherBottomLabel"
+                    android:text="@string/action_miracast" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnSignalSource"
+                style="@style/TvLauncherBottomButton"
+                android:layout_marginStart="8dp">
+
+                <ImageView
+                    style="@style/TvLauncherBottomIcon"
+                    android:contentDescription="@string/action_signal_source"
+                    android:src="@drawable/tv_icon_signal_source" />
+
+                <TextView
+                    style="@style/TvLauncherBottomLabel"
+                    android:text="@string/action_signal_source" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnMyApps"
+                style="@style/TvLauncherBottomButton"
+                android:layout_marginStart="8dp">
+
+                <ImageView
+                    style="@style/TvLauncherBottomIcon"
+                    android:contentDescription="@string/action_my_apps"
+                    android:src="@drawable/tv_icon_my_apps" />
+
+                <TextView
+                    style="@style/TvLauncherBottomLabel"
+                    android:text="@string/action_my_apps" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:id="@+id/btnSettings"
+                style="@style/TvLauncherBottomButton"
+                android:layout_marginStart="8dp">
+
+                <ImageView
+                    style="@style/TvLauncherBottomIcon"
+                    android:contentDescription="@string/action_settings"
+                    android:src="@drawable/tv_icon_settings" />
+
+                <TextView
+                    style="@style/TvLauncherBottomLabel"
+                    android:text="@string/action_settings" />
+            </FrameLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

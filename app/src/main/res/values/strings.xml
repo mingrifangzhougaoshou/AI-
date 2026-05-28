@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="app_netflix">Netflix</string>
+    <string name="app_netflix_caps">NETFLIX</string>
+    <string name="app_youtube">YouTube</string>
+    <string name="app_google_play">Google Play</string>
+    <string name="app_chrome">Chrome</string>
+    <string name="app_chrome_lower">chrome</string>
+    <string name="action_keystone">Keystone</string>
+    <string name="action_miracast">Miracast</string>
+    <string name="action_signal_source">Signal Source</string>
+    <string name="action_my_apps">My Apps</string>
+    <string name="action_settings">Settings</string>
+    <string name="toast_open_app">打开%1$s</string>
+    <string name="desc_usb">USB status</string>
+    <string name="desc_wifi">Wi-Fi status</string>
+    <string name="installed_apps_title">全部已安装应用</string>
+    <string name="installed_apps_count">共 %1$d 个应用</string>
+    <string name="installed_apps_empty">暂无可展示应用</string>
+    <string name="back">返回</string>
+</resources>

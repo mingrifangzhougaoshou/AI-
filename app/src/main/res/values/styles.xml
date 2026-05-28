@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="TvLauncherBigAppItem">
+        <item name="android:layout_width">150dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">false</item>
+        <item name="android:gravity">top|center_horizontal</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="TvLauncherBigAppCard">
+        <item name="android:layout_width">150dp</item>
+        <item name="android:layout_height">180dp</item>
+        <item name="android:clipChildren">true</item>
+        <item name="android:clipToPadding">true</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+
+    <style name="TvLauncherBigAppReflection">
+        <item name="android:layout_width">150dp</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:alpha">0.42</item>
+        <item name="android:clipChildren">true</item>
+        <item name="android:clipToPadding">true</item>
+        <item name="android:foreground">@drawable/reflection_fade</item>
+        <item name="android:scaleY">-1</item>
+    </style>
+
+    <style name="TvLauncherBigAppLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">36dp</item>
+        <item name="android:layout_gravity">bottom</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:shadowColor">#AA000000</item>
+        <item name="android:shadowDx">0</item>
+        <item name="android:shadowDy">1</item>
+        <item name="android:shadowRadius">1.5</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TvLauncherBottomButton">
+        <item name="android:layout_width">122dp</item>
+        <item name="android:layout_height">72dp</item>
+        <item name="android:background">@drawable/bg_action_button</item>
+        <item name="android:foreground">@drawable/fg_action_button_selected</item>
+        <item name="android:clipChildren">false</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">false</item>
+    </style>
+
+    <style name="TvLauncherBottomIcon">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">40dp</item>
+        <item name="android:layout_gravity">top|center_horizontal</item>
+        <item name="android:layout_marginTop">5dp</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+
+    <style name="TvLauncherBottomLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">25dp</item>
+        <item name="android:layout_gravity">bottom</item>
+        <item name="android:background">@drawable/bg_bottom_label</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+</resources>
